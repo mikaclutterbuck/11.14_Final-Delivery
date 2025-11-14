@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --bs-body-font-family: "Inter", sans-serif;
+  --color-principal: #2c3e50;
+  --color-sec: #8b7355;
+  --light-bg: #f8f9fa;}
+
+body { font-family: var(--bs-body-font-family); color: var(--color-principal); background-color: #ffffff; font-weight: 400;}
+
+header a:hover { color: var(--color-sec) !important;}
+
+h1,h2,h3,h4 { font-family: "Playfair Display", serif; font-weight: 700;}
+
+#nombre {font-size: 1.75rem; color: #1a1a1a; font-style: normal;}
+
+ img { border-radius: 0.5rem;}
+.image-section { background-color: var(--light-bg);}
+.image-section img { max-height: 600px; object-fit: cover;}
+
+.display-4 { font-size: 3rem; font-weight: 900;}
+.display-5 { font-size: 2.5rem;}
+
+.botones { background-color: transparent; color: var(--color-sec); border: 2px solid var(--color-sec); padding: 10px 20px; border-radius: 5px;}
+.botones:hover { background-color: var(--color-sec); color: #fff;border: 2px solid var(--color-sec);}
+
+section h2 {font-style: normal; color: #1a1a1a;}
+section h3 {font-weight: 400; color: var(--color-sec);}
+section h4 {font-size: 1.5rem; color: #2c3e50;}
+
+p { font-size: 1.1rem; line-height: 1.7; }
+
+.text-muted { font-size: 1rem; }
+.text-shadow {text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);}
+
+.rounded-3 {border-radius: 1rem !important;}
+.rounded-4 { border-radius: 1.5rem !important;}
+
+
+footer { font-size: 1rem; background-color: #1a1a1a;}
+footer a:hover { color: var(--color-sec) !important; }
+
+@media (max-width: 768px) {
+  .display-4 {font-size: 2rem;}
+  .display-5 {font-size: 1.75rem;}
+  .imagenes-nose {height: 300px;}
+ 
+  p { font-size: 1rem;}
+
+  section h4 { font-size: 1.25rem;}}
+
+@media (max-width: 576px) {
+   #nombre { font-size: 1.5rem; text-align: center;}
+   header a {font-size: 0.9rem;}
+  .imagenes-nose { height: 220px;}}
+
+.segundo-titulo { width: 100%; margin-left: auto;margin-right: auto;}
+.imagenes-nose { width: 100%; height: 450px; object-fit: cover; display: block;border-radius: 1.5rem;}
+
+.padding-extra { padding-top: 4rem; padding-bottom: 4rem;}
